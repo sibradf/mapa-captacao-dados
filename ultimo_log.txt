@@ -1,0 +1,12 @@
+19:39:44 cnpj_ibge: 7761
+19:40:29 plano_acao_especial: 57827 linhas
+19:40:29 planos de ação de municípios desde 2020: 52127
+19:40:54 plano_trabalho_especial: 56416 linhas
+19:40:55 orgao_analise_pendente_especial: 1438 linhas
+19:42:01 plano_trabalho_analise_especial: 112479 linhas
+19:42:09 relatorio_gestao_novo_especial: 25957 linhas
+19:42:39 executor_especial: 57374 linhas
+19:43:00 empenho_especial: 60322 linhas
+19:43:19 documento_habil_especial: 57986 linhas
+19:43:20 52127 planos; 0 sem código IBGE pelo CNPJ (o servidor casa pelo nome)
+19:43:21 {"processado_em": "2026-12-04T19:43:21+00:00", "ano_min": 2020, "planos": 52127, "sem_ibge": 0, "situacoes_plano_trabalho": {"CONCLUIDO_NT_TCU": 31107, "Em Ajuste do Plano de Trabalho": 408, "": 1208, "Enviado para Análise": 848, "APROVADO": 16405, "Em Complementação": 1480, "Concluído": 225, "REPROVADO": 388, "Em Elaboração": 58}, "fonte": "https://api.transferegov.gestao.gov.br/transferenciasespeciais/"}
