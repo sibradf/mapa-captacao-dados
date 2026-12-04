@@ -1,0 +1,272 @@
+19:26:37 tabelas: 281 países, 13748 NCM, 1274 SH4
+19:26:52 EXP_2024: 1603796 linhas
+19:27:14 IMP_2024: 2273708 linhas
+19:27:29 EXP_2025: 1709746 linhas
+19:27:52 IMP_2025: 2396286 linhas
+19:28:08 EXP_2026: 1562377 linhas
+19:28:29 IMP_2026: 2258051 linhas
+19:28:29 252 países com comércio
+19:28:34 160 China: exp 99940 mi · 15 oport · câmbio CNY 0 · 40 notícias
+19:28:39 249 Estados Unidos: exp 37682 mi · 15 oport · câmbio USD 274 · 40 notícias
+19:28:44 063 Argentina: exp 18105 mi · 15 oport · câmbio ARS 0 · 40 notícias
+19:28:49 023 Alemanha: exp 6524 mi · 15 oport · câmbio EUR 274 · 20 notícias
+19:28:53 361 Índia: exp 6866 mi · 15 oport · câmbio INR 0 · 40 notícias
+19:28:57 573 Países Baixos (Holanda): exp 11727 mi · 15 oport · câmbio EUR 274 · 4 notícias
+19:29:02 493 México: exp 7729 mi · 15 oport · câmbio MXN 0 · 40 notícias
+19:29:06 245 Espanha: exp 8783 mi · 15 oport · câmbio EUR 274 · 33 notícias
+19:29:10 386 Itália: exp 5362 mi · 15 oport · câmbio EUR 274 · 31 notícias
+19:29:14 158 Chile: exp 7176 mi · 15 oport · câmbio CLP 0 · 25 notícias
+19:29:20 399 Japão: exp 5489 mi · 15 oport · câmbio JPY 274 · 33 notícias
+19:29:24 676 Rússia: exp 1523 mi · 15 oport · câmbio RUB 0 · 35 notícias
+19:29:29 190 Coreia do Sul: exp 5467 mi · 15 oport · câmbio KRW 0 · 9 notícias
+19:29:33 741 Singapura: exp 7353 mi · 15 oport · câmbio SGD 0 · 6 notícias
+19:29:39 149 Canadá: exp 7252 mi · 15 oport · câmbio CAD 274 · 40 notícias
+19:29:42 275 França: exp 3097 mi · 15 oport · câmbio EUR 274 · 40 notícias
+19:29:48 628 Reino Unido: exp 4027 mi · 15 oport · câmbio GBP 274 · 8 notícias
+19:29:52 858 Vietnã: exp 3761 mi · 15 oport · câmbio VND 0 · 15 notícias
+19:29:57 586 Paraguai: exp 4013 mi · 15 oport · câmbio PYG 0 · 40 notícias
+19:30:02 053 Arábia Saudita: exp 3116 mi · 15 oport · câmbio SAR 0 · 40 notícias
+19:30:06 365 Indonésia: exp 4132 mi · 15 oport · câmbio IDR 0 · 10 notícias
+19:30:10 087 Bélgica: exp 4038 mi · 15 oport · câmbio EUR 274 · 1 notícias
+19:30:15 776 Tailândia: exp 3137 mi · 15 oport · câmbio THB 0 · 8 notícias
+19:30:19 827 Turquia: exp 4145 mi · 15 oport · câmbio TRY 0 · 10 notícias
+19:30:23 845 Uruguai: exp 3537 mi · 15 oport · câmbio UYU 0 · 40 notícias
+19:30:28 169 Colômbia: exp 3434 mi · 15 oport · câmbio COP 0 · 14 notícias
+19:30:33 767 Suíça: exp 2023 mi · 15 oport · câmbio CHF 274 · 6 notícias
+19:30:38 240 Egito: exp 3726 mi · 15 oport · câmbio EGP 0 · 12 notícias
+19:30:43 455 Malásia: exp 3532 mi · 15 oport · câmbio MYR 0 · 2 notícias
+19:30:47 589 Peru: exp 3182 mi · 15 oport · câmbio PEN 0 · 27 notícias
+19:30:51 607 Portugal: exp 3298 mi · 15 oport · câmbio EUR 274 · 40 notícias
+19:30:55 244 Emirados Árabes Unidos: exp 3765 mi · 15 oport · câmbio AED 0 · 3 notícias
+19:30:58 falha https://news.google.com/rss/search?q=Brazil%20%22Taiwan%22%20when%3A14d&hl=en-US&gl=US&ceid=US:en (1): HTTP Error 429: Too Many Requests
+19:31:10 161 Taiwan (Formosa): exp 1301 mi · 15 oport · câmbio TWD 0 · 1 notícias
+19:31:10 falha https://news.google.com/rss/search?q=Brasil%20%22Arg%C3%A9lia%22%20when%3A14d&hl=pt-BR&gl=BR&ceid=BR:pt-419 (1): HTTP Error 429: Too Many Requests
+19:31:21 falha https://news.google.com/rss/search?q=Brasil%20%22Arg%C3%A9lia%22%20when%3A14d&hl=pt-BR&gl=BR&ceid=BR:pt-419 (2): HTTP Error 429: Too Many Requests
+19:31:43 falha https://news.google.com/rss/search?q=Brazil%20%22Algeria%22%20when%3A14d&hl=en-US&gl=US&ceid=US:en (1): HTTP Error 429: Too Many Requests
+19:31:54 059 Argélia: exp 2332 mi · 15 oport · câmbio - 0 · 6 notícias
+19:32:00 764 Suécia: exp 903 mi · 15 oport · câmbio SEK 274 · 4 notícias
+19:32:03 372 Irã: exp 2921 mi · 15 oport · câmbio - 0 · 18 notícias
+19:32:04 falha https://news.google.com/rss/search?q=Brasil%20%22Bangladesh%22%20when%3A14d&hl=pt-BR&gl=BR&ceid=BR:pt-419 (1): HTTP Error 429: Too Many Requests
+19:32:17 081 Bangladesh: exp 2710 mi · 15 oport · câmbio - 0 · 2 notícias
+19:32:22 474 Marrocos: exp 1366 mi · 15 oport · câmbio MAD 0 · 25 notícias
+19:32:27 267 Filipinas: exp 2362 mi · 15 oport · câmbio PHP 0 · 39 notícias
+19:32:31 603 Polônia: exp 1552 mi · 15 oport · câmbio PLN 0 · 8 notícias
+19:32:35 097 Bolívia: exp 1312 mi · 15 oport · câmbio BOB 0 · 20 notícias
+19:32:40 528 Nigéria: exp 1020 mi · 15 oport · câmbio NGN 0 · 3 notícias
+19:32:45 538 Noruega: exp 1536 mi · 15 oport · câmbio NOK 274 · 5 notícias
+19:32:49 351 Hong Kong: exp 1424 mi · 15 oport · câmbio HKD 0 · 5 notícias
+19:32:54 756 África do Sul: exp 1467 mi · 15 oport · câmbio ZAR 0 · 11 notícias
+19:32:59 232 Dinamarca: exp 604 mi · 15 oport · câmbio DKK 274 · 5 notícias
+19:33:03 556 Omã: exp 1199 mi · 15 oport · câmbio - 0 · 13 notícias
+19:33:08 383 Israel: exp 569 mi · 15 oport · câmbio ILS 0 · 18 notícias
+19:33:13 069 Austrália: exp 777 mi · 15 oport · câmbio AUD 274 · 8 notícias
+19:33:17 375 Irlanda: exp 453 mi · 15 oport · câmbio EUR 274 · 21 notícias
+19:33:21 576 Paquistão: exp 1565 mi · 15 oport · câmbio PKR 0 · 7 notícias
+19:33:25 072 Áustria: exp 139 mi · 12 oport · câmbio EUR 274 · 1 notícias
+19:33:29 580 Panamá: exp 1587 mi · 15 oport · câmbio - 0 · 1 notícias
+19:33:32 271 Finlândia: exp 505 mi · 15 oport · câmbio EUR 274 · 4 notícias
+19:33:36 369 Iraque: exp 1485 mi · 15 oport · câmbio - 0 · 3 notícias
+19:33:39 239 Equador: exp 1097 mi · 15 oport · câmbio - 0 · 5 notícias
+19:33:44 850 Venezuela: exp 838 mi · 15 oport · câmbio VES 0 · 40 notícias
+19:33:48 040 Angola: exp 593 mi · 15 oport · câmbio - 0 · 13 notícias
+19:33:51 611 Porto Rico: exp 305 mi · 15 oport · câmbio - 0 · 12 notícias
+19:33:55 080 Barein: exp 878 mi · 15 oport · câmbio - 0 · 0 notícias
+19:33:58 337 Guiana: exp 450 mi · 15 oport · câmbio - 0 · 11 notícias
+19:34:02 105 Brasil: exp 374 mi · 15 oport · câmbio - 0 · 40 notícias
+19:34:07 154 Catar: exp 373 mi · 15 oport · câmbio QAR 0 · 21 notícias
+19:34:11 791 Tcheca, República: exp 65 mi · 6 oport · câmbio CZK 0 · 4 notícias
+19:34:15 193 Costa do Marfim: exp 225 mi · 15 oport · câmbio - 0 · 0 notícias
+19:34:19 647 República Dominicana: exp 762 mi · 15 oport · câmbio - 0 · 4 notícias
+19:34:22 815 Trinidad e Tobago: exp 310 mi · 15 oport · câmbio - 0 · 0 notícias
+19:34:26 111 Bulgária: exp 657 mi · 15 oport · câmbio - 0 · 2 notícias
+19:34:31 355 Hungria: exp 197 mi · 15 oport · câmbio HUF 0 · 1 notícias
+19:34:35 670 Romênia: exp 291 mi · 15 oport · câmbio RON 0 · 1 notícias
+19:34:38 317 Guatemala: exp 569 mi · 15 oport · câmbio - 0 · 0 notícias
+19:34:42 289 Gana: exp 396 mi · 15 oport · câmbio - 0 · 13 notícias
+19:34:46 403 Jordânia: exp 548 mi · 15 oport · câmbio - 0 · 0 notícias
+19:34:50 196 Costa Rica: exp 433 mi · 15 oport · câmbio - 0 · 19 notícias
+19:34:53 301 Grécia: exp 510 mi · 15 oport · câmbio EUR 274 · 5 notícias
+19:34:57 438 Líbia: exp 587 mi · 15 oport · câmbio - 0 · 0 notícias
+19:35:00 246 Eslovênia: exp 358 mi · 15 oport · câmbio EUR 274 · 1 notícias
+19:35:04 247 Eslováquia: exp 25 mi · 3 oport · câmbio EUR 274 · 0 notícias
+19:35:07 434 Libéria: exp 494 mi · 15 oport · câmbio - 0 · 0 notícias
+19:35:11 431 Líbano: exp 462 mi · 15 oport · câmbio - 0 · 6 notícias
+19:35:15 077 Bahamas: exp 199 mi · 15 oport · câmbio - 0 · 0 notícias
+19:35:18 888 Congo, República Democrática: exp 250 mi · 15 oport · câmbio - 0 · 5 notícias
+19:35:22 281 Gabão: exp 108 mi · 10 oport · câmbio - 0 · 0 notícias
+19:35:26 198 Coveite (Kuweit): exp 351 mi · 15 oport · câmbio KWD 0 · 0 notícias
+19:35:30 291 Geórgia: exp 385 mi · 15 oport · câmbio - 0 · 1 notícias
+19:35:34 728 Senegal: exp 378 mi · 15 oport · câmbio - 0 · 3 notícias
+19:35:37 820 Tunísia: exp 289 mi · 15 oport · câmbio - 0 · 2 notícias
+19:35:41 800 Togo: exp 369 mi · 15 oport · câmbio - 0 · 0 notícias
+19:35:44 357 Iêmen: exp 357 mi · 15 oport · câmbio - 0 · 0 notícias
+19:35:48 199 Cuba: exp 283 mi · 15 oport · câmbio - 0 · 8 notícias
+19:35:52 476 Marshall, Ilhas: exp 281 mi · 15 oport · câmbio - 0 · 0 notícias
+19:35:56 329 Guiné: exp 244 mi · 15 oport · câmbio - 0 · 3 notícias
+19:35:59 379 Islândia: exp 219 mi · 15 oport · câmbio - 0 · 3 notícias
+19:36:03 145 Camarões: exp 188 mi · 15 oport · câmbio - 0 · 1 notícias
+19:36:06 488 Mauritânia: exp 225 mi · 15 oport · câmbio - 0 · 0 notícias
+19:36:09 falha https://news.google.com/rss/search?q=Brazil%20%22Kazakhstan%22%20when%3A14d&hl=en-US&gl=US&ceid=US:en (1): HTTP Error 429: Too Many Requests
+19:36:20 153 Cazaquistão: exp 45 mi · 3 oport · câmbio - 0 · 1 notícias
+19:36:25 548 Nova Zelândia: exp 134 mi · 11 oport · câmbio NZD 0 · 4 notícias
+19:36:29 141 Camboja: exp 35 mi · 3 oport · câmbio - 0 · 0 notícias
+19:36:33 687 El Salvador: exp 188 mi · 14 oport · câmbio - 0 · 2 notícias
+19:36:37 345 Honduras: exp 170 mi · 14 oport · câmbio - 0 · 0 notícias
+19:36:40 750 Sri Lanka: exp 98 mi · 10 oport · câmbio - 0 · 3 notícias
+19:36:44 847 Uzbequistão: exp 119 mi · 13 oport · câmbio - 0 · 1 notícias
+19:36:48 824 Turcomenistão: exp 19 mi · 2 oport · câmbio - 0 · 0 notícias
+19:36:51 467 Malta: exp 167 mi · 14 oport · câmbio EUR 274 · 2 notícias
+19:36:55 521 Nicarágua: exp 155 mi · 13 oport · câmbio - 0 · 4 notícias
+19:36:59 251 Estônia: exp 102 mi · 10 oport · câmbio EUR 274 · 2 notícias
+19:37:02 831 Ucrânia: exp 72 mi · 5 oport · câmbio - 0 · 16 notícias
+19:37:06 177 Congo: exp 156 mi · 12 oport · câmbio - 0 · 5 notícias
+19:37:09 445 Luxemburgo: exp 83 mi · 9 oport · câmbio EUR 274 · 3 notícias
+19:37:13 285 Gâmbia: exp 146 mi · 13 oport · câmbio - 0 · 0 notícias
+19:37:16 427 Letônia: exp 99 mi · 9 oport · câmbio EUR 274 · 0 notícias
+19:37:20 229 Benin: exp 136 mi · 11 oport · câmbio - 0 · 0 notícias
+19:37:24 195 Croácia: exp 96 mi · 8 oport · câmbio EUR 274 · 1 notícias
+19:37:27 442 Lituânia: exp 42 mi · 3 oport · câmbio EUR 274 · 0 notícias
+19:37:31 017 Albânia: exp 125 mi · 10 oport · câmbio - 0 · 0 notícias
+19:37:35 737 Sérvia: exp 66 mi · 5 oport · câmbio - 0 · 1 notícias
+19:37:38 748 Somália: exp 126 mi · 11 oport · câmbio - 0 · 0 notícias
+19:37:42 623 Quênia: exp 123 mi · 12 oport · câmbio - 0 · 5 notícias
+19:37:46 391 Jamaica: exp 98 mi · 10 oport · câmbio - 0 · 4 notícias
+19:37:49 331 Guiné Equatorial: exp 43 mi · 3 oport · câmbio - 0 · 0 notícias
+19:37:53 485 Maurício: exp 72 mi · 5 oport · câmbio - 0 · 4 notícias
+19:37:56 341 Haiti: exp 71 mi · 6 oport · câmbio - 0 · 5 notícias
+19:38:00 715 Santa Lúcia: exp 69 mi · 6 oport · câmbio - 0 · 1 notícias
+19:38:04 866 Virgens, Ilhas (Americanas): exp 68 mi · 6 oport · câmbio - 0 · 0 notícias
+19:38:08 064 Armênia: exp 50 mi · 5 oport · câmbio - 0 · 1 notícias
+19:38:11 163 Chipre: exp 62 mi · 5 oport · câmbio EUR 274 · 4 notícias
+19:38:15 578 Palestina: exp 64 mi · 5 oport · câmbio - 0 · 10 notícias
+19:38:18 065 Aruba: exp 63 mi · 5 oport · câmbio - 0 · 2 notícias
+19:38:22 498 Montenegro: exp 59 mi · 3 oport · câmbio - 0 · 1 notícias
+19:38:26 137 Cayman, Ilhas: exp 58 mi · 6 oport · câmbio - 0 · 0 notícias
+19:38:30 735 Serra Leoa: exp 57 mi · 5 oport · câmbio - 0 · 0 notícias
+19:38:33 770 Suriname: exp 55 mi · 6 oport · câmbio - 0 · 2 notícias
+19:38:37 200 Curaçao: exp 53 mi · 5 oport · câmbio - 0 · 0 notícias
+19:38:41 505 Moçambique: exp 43 mi · 3 oport · câmbio - 0 · 30 notícias
+19:38:44 093 Mianmar: exp 39 mi · 3 oport · câmbio - 0 · 0 notícias
+19:38:48 780 Tanzânia: exp 48 mi · 4 oport · câmbio - 0 · 10 notícias
+19:38:51 127 Cabo Verde: exp 46 mi · 3 oport · câmbio - 0 · 8 notícias
+19:38:55 449 Macedônia: exp 20 mi · 2 oport · câmbio - 0 · 0 notícias
+19:38:59 420 Laos: exp 22 mi · 2 oport · câmbio - 0 · 0 notícias
+19:39:02 744 Síria: exp 39 mi · 3 oport · câmbio - 0 · 2 notícias
+19:39:06 043 Antígua e Barbuda: exp 35 mi · 3 oport · câmbio - 0 · 0 notícias
+19:39:09 108 Brunei: exp 1 mi · 0 oport · câmbio - 0 · 0 notícias
+19:39:13 253 Etiópia: exp 31 mi · 3 oport · câmbio - 0 · 1 notícias
+19:39:16 083 Barbados: exp 32 mi · 3 oport · câmbio - 0 · 0 notícias
+19:39:20 440 Liechtenstein: exp 17 mi · 2 oport · câmbio - 0 · 0 notícias
+19:39:23 000 Não Definido: exp 0 mi · 0 oport · câmbio - 0 · 0 notícias
+19:39:27 293 Gibraltar: exp 29 mi · 2 oport · câmbio - 0 · 0 notícias
+19:39:31 507 Namíbia: exp 28 mi · 3 oport · câmbio - 0 · 1 notícias
+19:39:34 073 Azerbaijão: exp 27 mi · 3 oport · câmbio - 0 · 3 notícias
+19:39:38 461 Maldivas: exp 24 mi · 3 oport · câmbio - 0 · 0 notícias
+19:39:41 098 Bósnia-Herzegovina: exp 12 mi · 0 oport · câmbio - 0 · 0 notícias
+19:39:45 783 Djibuti: exp 21 mi · 2 oport · câmbio - 0 · 0 notícias
+19:39:48 450 Madagascar: exp 13 mi · 0 oport · câmbio - 0 · 0 notícias
+19:39:52 788 Chade: exp 17 mi · 2 oport · câmbio - 0 · 4 notícias
+19:39:56 697 San Marino: exp 0 mi · 0 oport · câmbio - 0 · 0 notícias
+19:39:59 863 Virgens, Ilhas (Britânicas): exp 13 mi · 0 oport · câmbio - 0 · 0 notícias
+19:40:02 297 Granada: exp 15 mi · 0 oport · câmbio - 0 · 0 notícias
+19:40:06 088 Belize: exp 14 mi · 0 oport · câmbio - 0 · 0 notícias
+19:40:10 090 Bermudas: exp 13 mi · 0 oport · câmbio - 0 · 0 notícias
+19:40:13 085 Belarus: exp 9 mi · 0 oport · câmbio - 0 · 0 notícias
+19:40:17 359 Ilha de Man: exp 14 mi · 0 oport · câmbio - 0 · 0 notícias
+19:40:21 542 Nova Caledônia: exp 13 mi · 0 oport · câmbio - 0 · 0 notícias
+19:40:24 699 Sint Maarten: exp 13 mi · 0 oport · câmbio - 0 · 0 notícias
+19:40:28 599 Polinésia Francesa: exp 13 mi · 0 oport · câmbio - 0 · 0 notícias
+19:40:31 731 Seicheles: exp 11 mi · 0 oport · câmbio - 0 · 0 notícias
+19:40:35 795 Timor Leste: exp 12 mi · 0 oport · câmbio - 0 · 0 notícias
+19:40:38 531 Niue: exp 11 mi · 0 oport · câmbio - 0 · 0 notícias
+19:40:42 173 Comores: exp 11 mi · 0 oport · câmbio - 0 · 0 notícias
+19:40:46 031 Burkina Faso: exp 10 mi · 0 oport · câmbio - 0 · 0 notícias
+19:40:49 833 Uganda: exp 9 mi · 0 oport · câmbio - 0 · 0 notícias
+19:40:53 495 Mônaco: exp 0 mi · 0 oport · câmbio - 0 · 2 notícias
+19:40:57 810 Tonga: exp 8 mi · 0 oport · câmbio - 0 · 0 notícias
+19:41:00 489 Mayotte: exp 8 mi · 0 oport · câmbio - 0 · 0 notícias
+19:41:00 falha https://news.google.com/rss/search?q=Brasil%20%22Mold%C3%A1via%22%20when%3A14d&hl=pt-BR&gl=BR&ceid=BR:pt-419 (1): HTTP Error 429: Too Many Requests
+19:41:14 494 Moldávia: exp 1 mi · 0 oport · câmbio - 0 · 1 notícias
+19:41:18 890 Zâmbia: exp 7 mi · 0 oport · câmbio - 0 · 0 notícias
+19:41:21 665 Zimbábue: exp 5 mi · 0 oport · câmbio - 0 · 0 notícias
+19:41:25 705 São Vicente e Granadinas: exp 7 mi · 0 oport · câmbio - 0 · 0 notícias
+19:41:28 235 Dominica: exp 7 mi · 0 oport · câmbio - 0 · 0 notícias
+19:41:32 458 Malavi: exp 3 mi · 0 oport · câmbio - 0 · 0 notícias
+19:41:35 477 Martinica: exp 7 mi · 0 oport · câmbio - 0 · 0 notícias
+19:41:39 640 República Centro-Africana: exp 6 mi · 0 oport · câmbio - 0 · 0 notícias
+19:41:43 325 Guiana Francesa: exp 6 mi · 0 oport · câmbio - 0 · 2 notícias
+19:41:46 309 Guadalupe: exp 6 mi · 0 oport · câmbio - 0 · 0 notícias
+19:41:50 447 Macau: exp 4 mi · 0 oport · câmbio - 0 · 4 notícias
+19:41:53 695 São Cristóvão e Névis: exp 5 mi · 0 oport · câmbio - 0 · 4 notícias
+19:41:57 334 Guiné-Bissau: exp 5 mi · 0 oport · câmbio - 0 · 1 notícias
+19:42:01 760 Sudão do Sul: exp 5 mi · 0 oport · câmbio - 0 · 1 notícias
+19:42:04 497 Mongólia: exp 4 mi · 0 oport · câmbio - 0 · 0 notícias
+19:42:08 660 Reunião: exp 5 mi · 0 oport · câmbio - 0 · 40 notícias
+19:42:12 690 Samoa: exp 4 mi · 0 oport · câmbio - 0 · 0 notícias
+19:42:15 545 Papua Nova Guiné: exp 4 mi · 0 oport · câmbio - 0 · 0 notícias
+19:42:19 013 Afeganistão: exp 3 mi · 0 oport · câmbio - 0 · 16 notícias
+19:42:23 720 São Tomé e Príncipe: exp 4 mi · 0 oport · câmbio - 0 · 0 notícias
+19:42:26 625 Quirguistão: exp 1 mi · 0 oport · câmbio - 0 · 0 notícias
+19:42:30 426 Lesoto: exp 3 mi · 0 oport · câmbio - 0 · 0 notícias
+19:42:33 099 Bonaire, Saint Eustatius e Saba: exp 3 mi · 0 oport · câmbio - 0 · 0 notícias
+19:42:37 823 Turcas e Caicos, Ilhas: exp 3 mi · 0 oport · câmbio - 0 · 1 notícias
+19:42:41 517 Nepal: exp 3 mi · 0 oport · câmbio - 0 · 0 notícias
+19:42:44 525 Níger: exp 3 mi · 0 oport · câmbio - 0 · 0 notícias
+19:42:48 551 Vanuatu: exp 3 mi · 0 oport · câmbio - 0 · 0 notícias
+19:42:51 101 Botsuana: exp 2 mi · 0 oport · câmbio - 0 · 0 notícias
+19:42:55 675 Ruanda: exp 2 mi · 0 oport · câmbio - 0 · 1 notícias
+19:42:59 698 São Martinho, Ilha de (parte francesa): exp 2 mi · 0 oport · câmbio - 0 · 0 notícias
+19:43:02 119 Butão: exp 1 mi · 0 oport · câmbio - 0 · 0 notícias
+19:43:06 693 São Bartolomeu: exp 2 mi · 0 oport · câmbio - 0 · 0 notícias
+19:43:09 464 Mali: exp 2 mi · 0 oport · câmbio - 0 · 0 notícias
+19:43:13 759 Sudão: exp 1 mi · 0 oport · câmbio - 0 · 1 notícias
+19:43:17 575 Palau: exp 1 mi · 0 oport · câmbio - 0 · 0 notícias
+19:43:20 870 Fiji: exp 1 mi · 0 oport · câmbio - 0 · 0 notícias
+19:43:24 041 Anguilla: exp 1 mi · 0 oport · câmbio - 0 · 0 notícias
+19:43:28 566 Pacífico, Ilhas do (EUA): exp 1 mi · 0 oport · câmbio - 0 · 7 notícias
+19:43:31 313 Guam: exp 1 mi · 0 oport · câmbio - 0 · 0 notícias
+19:43:35 115 Burundi: exp 1 mi · 0 oport · câmbio - 0 · 0 notícias
+19:43:38 691 Samoa Americana: exp 0 mi · 0 oport · câmbio - 0 · 0 notícias
+19:43:42 511 Christmas (Navidad), Ilha: exp 0 mi · 0 oport · câmbio - 0 · 2 notícias
+19:43:45 772 Tadjiquistão: exp 0 mi · 0 oport · câmbio - 0 · 0 notícias
+19:43:49 805 Toquelau: exp 0 mi · 0 oport · câmbio - 0 · 0 notícias
+19:43:52 754 Suazilândia: exp 0 mi · 0 oport · câmbio - 0 · 0 notícias
+19:43:56 593 Pitcairn: exp 0 mi · 0 oport · câmbio - 0 · 0 notícias
+19:43:59 501 Montserrat: exp 0 mi · 0 oport · câmbio - 0 · 0 notícias
+19:44:03 015 Aland, Ilhas: exp 0 mi · 0 oport · câmbio - 0 · 0 notícias
+19:44:06 535 Norfolk, Ilha: exp 0 mi · 0 oport · câmbio - 0 · 0 notícias
+19:44:10 782 Território Britânico do Oceano Índico: exp 0 mi · 0 oport · câmbio - 0 · 0 notícias
+19:44:13 499 Micronésia: exp 0 mi · 0 oport · câmbio - 0 · 0 notícias
+19:44:17 243 Eritreia: exp 0 mi · 0 oport · câmbio - 0 · 0 notícias
+19:44:21 187 Coreia do Norte: exp 0 mi · 0 oport · câmbio - 0 · 0 notícias
+19:44:24 875 Wallis e Futuna, Ilhas: exp 0 mi · 0 oport · câmbio - 0 · 0 notícias
+19:44:28 508 Nauru: exp 0 mi · 0 oport · câmbio - 0 · 0 notícias
+19:44:31 165 Cocos (Keeling), Ilhas: exp 0 mi · 0 oport · câmbio - 0 · 6 notícias
+19:44:35 037 Andorra: exp 0 mi · 0 oport · câmbio - 0 · 0 notícias
+19:44:38 343 Heard e ilhas mcdonald, Ilha: exp 0 mi · 0 oport · câmbio - 0 · 0 notícias
+19:44:42 828 Tuvalu: exp 0 mi · 0 oport · câmbio - 0 · 0 notícias
+19:44:45 781 Terras Austrais Francesas: exp 0 mi · 0 oport · câmbio - 0 · 0 notícias
+19:44:49 102 Bouvet, Ilha: exp 0 mi · 0 oport · câmbio - 0 · 0 notícias
+19:44:53 677 Salomão, Ilhas: exp 0 mi · 0 oport · câmbio - 0 · 13 notícias
+19:44:56 255 Falkland (Malvinas): exp 0 mi · 0 oport · câmbio - 0 · 0 notícias
+19:45:00 472 Marianas do Norte, Ilhas: exp 0 mi · 0 oport · câmbio - 0 · 0 notícias
+19:45:03 259 Faroe, Ilhas: exp 0 mi · 0 oport · câmbio - 0 · 0 notícias
+19:45:07 321 Guernsey: exp 0 mi · 0 oport · câmbio - 0 · 0 notícias
+19:45:10 042 Antártica: exp 0 mi · 0 oport · câmbio - 0 · 5 notícias
+19:45:14 292 Geórgia do Sul e Sandwich do Sul, Ilhas: exp 0 mi · 0 oport · câmbio - 0 · 0 notícias
+19:45:18 183 Cook, Ilhas: exp 0 mi · 0 oport · câmbio - 0 · 1 notícias
+19:45:21 411 Kiribati: exp 0 mi · 0 oport · câmbio - 0 · 0 notícias
+19:45:25 848 Vaticano: exp 0 mi · 0 oport · câmbio - 0 · 2 notícias
+19:45:28 305 Groenlândia: exp 0 mi · 0 oport · câmbio - 0 · 0 notícias
+19:45:32 755 Svalbard e Jan Mayen: exp 0 mi · 0 oport · câmbio - 0 · 0 notícias
+19:45:35 995 Bancos Centrais: exp 0 mi · 0 oport · câmbio - 0 · 0 notícias
+19:45:39 710 Santa Helena: exp 0 mi · 0 oport · câmbio - 0 · 1 notícias
+19:45:42 700 São Pedro e Miquelon: exp 0 mi · 0 oport · câmbio - 0 · 0 notícias
+19:45:46 393 Jersey: exp 0 mi · 0 oport · câmbio - 0 · 4 notícias
+19:45:50 685 Saara Ocidental: exp 0 mi · 0 oport · câmbio - 0 · 0 notícias
+19:45:53 997 Organizações Internacionais: exp 0 mi · 0 oport · câmbio - 0 · 0 notícias
+19:46:06 EXP_2022: totais para o validador
+19:46:24 IMP_2022: totais para o validador
+19:46:37 EXP_2023: totais para o validador
+19:46:54 IMP_2023: totais para o validador
+19:46:54 ok
