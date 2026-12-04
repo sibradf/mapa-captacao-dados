@@ -1,0 +1,64 @@
+{
+ "sinasc": {
+  "anos": [
+   2025,
+   2024,
+   2023
+  ],
+  "vazios": [],
+  "linhas": 100260,
+  "gerado": "2026-12-04T07:01:16+00:00",
+  "segundos": 80,
+  "erro": "",
+  "def": "sinasc/cnv/nvbr.def"
+ },
+ "sim": {
+  "anos": [
+   2025,
+   2024,
+   2023
+  ],
+  "vazios": [],
+  "linhas": 100260,
+  "gerado": "2026-12-04T07:01:30+00:00",
+  "segundos": 13,
+  "erro": "",
+  "def": "sim/cnv/obt10br.def"
+ },
+ "infantil": {
+  "anos": [
+   2025,
+   2024,
+   2023
+  ],
+  "vazios": [],
+  "linhas": 11998,
+  "gerado": "2026-12-04T07:01:33+00:00",
+  "segundos": 3,
+  "erro": "",
+  "def": "sim/cnv/inf10br.def"
+ },
+ "leitos": {
+  "anos": [
+   2026
+  ],
+  "vazios": [],
+  "linhas": 7178,
+  "gerado": "2026-12-04T07:01:36+00:00",
+  "segundos": 2,
+  "erro": "",
+  "def": "cnes/cnv/leiintbr.def"
+ },
+ "aps": {
+  "anos": [
+   2026
+  ],
+  "vazios": [],
+  "linhas": 11140,
+  "gerado": "2026-12-04T07:02:48+00:00",
+  "segundos": 72,
+  "erro": "",
+  "def": "https://relatorioaps-prd.saude.gov.br",
+  "competencia": "202609"
+ }
+}

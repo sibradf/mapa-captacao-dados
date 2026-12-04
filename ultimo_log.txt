@@ -1,0 +1,31 @@
+07:00:03 sinasc 2025/q_pre7: 5571 municípios
+07:00:08 sinasc 2025/q_ces: 5571 municípios
+07:00:14 sinasc 2025/q_adol: 5571 municípios
+07:00:19 sinasc 2025/q_baixo: 5571 municípios
+07:00:24 sinasc 2025/q_prem: 5571 municípios
+07:00:29 sinasc 2024/q_pre7: 5570 municípios
+07:00:34 sinasc 2024/q_ces: 5570 municípios
+07:00:40 sinasc 2024/q_adol: 5570 municípios
+07:00:44 sinasc 2024/q_baixo: 5570 municípios
+07:00:49 sinasc 2024/q_prem: 5570 municípios
+07:00:55 sinasc 2023/q_pre7: 5569 municípios
+07:00:59 sinasc 2023/q_ces: 5569 municípios
+07:01:05 sinasc 2023/q_adol: 5569 municípios
+07:01:10 sinasc 2023/q_baixo: 5569 municípios
+07:01:15 sinasc 2023/q_prem: 5569 municípios
+07:01:16 sinasc: ok, anos [2025, 2024, 2023], 100260 linhas
+07:01:21 sim 2025/caps: 5570 municípios
+07:01:25 sim 2024/caps: 5570 municípios
+07:01:29 sim 2023/caps: 5570 municípios
+07:01:30 sim: ok, anos [2025, 2024, 2023], 100260 linhas
+07:01:32 infantil 2025/total: 3915 municípios
+07:01:32 infantil 2024/total: 4004 municípios
+07:01:33 infantil 2023/total: 4079 municípios
+07:01:33 infantil: ok, anos [2025, 2024, 2023], 11998 linhas
+07:01:35 leitos 2026/existente: 3605 municípios
+07:01:36 leitos 2026/sus: 3573 municípios
+07:01:36 leitos: ok, anos [2026], 7178 linhas
+07:02:17 aps 202611: só 0 municípios
+07:02:44 aps 202610: só 0 municípios
+07:02:48 aps 202609: 5570 municípios
+07:02:48 aps: ok, anos [2026], 11140 linhas
