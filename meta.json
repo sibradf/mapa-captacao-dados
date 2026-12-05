@@ -1,0 +1,14 @@
+{
+ "data_carga_governo": "05/12/2026 06:31:34",
+ "detalhes": 84189,
+ "processado_em": "2026-12-05T18:49:44+00:00",
+ "ano_min": 2019,
+ "programas": 4822,
+ "programas_abertos": 245,
+ "propostas": 329532,
+ "habilitados": 19003,
+ "programas_com_lista_fechada": 52,
+ "convenios_vivos": 61254,
+ "falhas_download": [],
+ "fonte": "https://api-publica.transferegov.gestao.gov.br/downloads/dadosgov/"
+}

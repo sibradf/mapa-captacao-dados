@@ -1,0 +1,24 @@
+18:47:55 baixou data_carga_siconv (0.0 MB)
+18:47:57 baixou siconv_programa (10.7 MB)
+18:47:58 baixou siconv_programa_proponentes (2.4 MB)
+18:48:00 baixou siconv_proponentes (6.1 MB)
+18:48:01 baixou siconv_programa_proposta (6.2 MB)
+18:48:07 baixou siconv_proposta (197.1 MB)
+18:48:09 baixou siconv_convenio (17.7 MB)
+18:48:10 baixou siconv_emenda (8.0 MB)
+18:48:14 baixou siconv_meta_crono_fisico (107.2 MB)
+18:48:21 baixou siconv_plano_aplicacao_detalhado (281.9 MB)
+18:48:23 baixou siconv_licitacao (26.2 MB)
+18:48:26 baixou siconv_contrato (72.6 MB)
+18:48:28 baixou siconv_desembolso (16.4 MB)
+18:48:32 baixou siconv_historico_situacao (99.9 MB)
+18:48:38 programas no arquivo: 53167
+18:48:49 propostas de municípios desde 2019: 329532
+18:48:51 gravou convenios.csv.gz: 61254 linhas, 2.4 MB
+18:48:51 convênios vivos de municípios: 61254
+18:48:52 gravou programas.csv.gz: 4822 linhas, 0.2 MB
+18:48:56 gravou propostas.csv.gz: 329532 linhas, 15.4 MB
+18:48:57 gravou habilitados.csv.gz: 19003 linhas, 0.1 MB
+18:48:57 gravou cnpj_ibge.csv.gz: 7761 linhas, 0.1 MB
+18:49:44 detalhes: 84189 convênios em 500 fatias, 29.0 MB
+18:49:44 {"data_carga_governo": "05/12/2026 06:31:34", "detalhes": 84189, "processado_em": "2026-12-05T18:49:44+00:00", "ano_min": 2019, "programas": 4822, "programas_abertos": 245, "propostas": 329532, "habilitados": 19003, "programas_com_lista_fechada": 52, "convenios_vivos": 61254, "falhas_download": [], "fonte": "https://api-publica.transferegov.gestao.gov.br/downloads/dadosgov/"}
